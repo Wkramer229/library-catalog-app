@@ -1,0 +1,175 @@
+/* Global Styles */
+/* CSS Style sheet*/
+/*Web 240 -  Wendy Kramer || Library Assignment 10  Library Due April 8, 2025*/
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f9f6f1;
+  color: #333;
+  margin: auto;
+  padding: 20px;
+  max-width: 800px;
+}
+h1,
+h2 {
+  font-family: "Georgia", serif;
+  text-align: center;
+  margin-bottom: 20px;
+}
+/*Form Styling*/
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+/*Input Styling*/
+input,
+select,
+button {
+  padding: 10px;
+  font-size: 16px;
+}
+/*Button Styling */
+button {
+  background-color: #4caf50;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+button[type="reset"] {
+  background-color: #ccc;
+  color: #000;
+}
+button:hover {
+  opacity: 0.9;
+}
+/* List Styling*/
+#output ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+#output li {
+  background-color: white;
+  padding: 10px;
+  margin: 5px 0;
+  border-left: 5px solid #4caf50;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#output li span:first-child {
+  flex: 1;
+  max-width: 70%;
+  overflow-wrap: break-word;
+}
+
+#output li span:last-child {
+  display: flex;
+  gap: 8px;
+}
+
+#output li strong {
+  font-size: 1.1em;
+  color: #2c3e50;
+}
+
+#output button {
+  display: inline-block;
+  margin-left: 5px;
+  padding: 6px 10px;
+  font-size: 14px;
+}
+
+#message {
+  text-align: center;
+  color: green;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.9em;
+  color: #777;
+  margin-top: 40px;
+}
+
+#available-filter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: bold;
+  background-color: #e9ffe9;
+  border: 2px solid #4caf50;
+  padding: 10px;
+  margin: 20px auto;
+  width: fit-content;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+/*Inventory Format*/
+
+.inventory-list ul {
+  list-style: none;
+  padding-left: 0;
+}
+.inventory-list li {
+  background: #fff8dc;
+  padding: 8px;
+  margin: 5px 0;
+  border-left: 4px solid #333;
+}
+
+.inventory-list li {
+  font-family: "Georgia", serif;
+  font-size: 1em;
+  line-height: 1.5;
+  color: #2c3e50;
+  word-break: break-word;
+}
+
+.inventory-list h2 {
+  margin-top: 30px;
+  font-size: 1.2em;
+  text-align: center;
+  color: #444;
+}
+.form-wrapper {
+  position: relative;
+  padding: 40px;
+  border: 2px solid #d4af7f;
+  border-radius: 8px;
+  background-color: #fffaf2;
+  margin-bottom: 30px;
+}
+
+/*Book Border Formatting*/
+.book-icon {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  z-index: 1;
+}
+
+.book-icon.top-left {
+  top: -16px;
+  left: -16px;
+}
+
+.book-icon.top-right {
+  top: -16px;
+  right: -16px;
+}
+
+.book-icon.bottom-left {
+  bottom: -16px;
+  left: -16px;
+}
+
+.book-icon.bottom-right {
+  bottom: -16px;
+  right: -16px;
+}

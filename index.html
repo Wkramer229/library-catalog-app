@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <!--Web 240  -  Wendy Kramer Assignment 10|| Library Due April 8, 2025-->
+
+    <title>Library System</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Library Catalog</h1>
+
+      <!--Library Catalog-->
+      <div class="form-wrapper">
+        <!-- Decorative Book Icons (Corners) -->
+        <img
+          src="https://cdn-icons-png.flaticon.com/128/29/29302.png"
+          alt="Book"
+          class="book-icon top-left"
+        />
+        <img
+          src="https://cdn-icons-png.flaticon.com/128/29/29302.png"
+          alt="Book"
+          class="book-icon top-right"
+        />
+
+        <form id="form">
+          <input type="text" id="title" placeholder="Title" required />
+          <input type="text" id="author" placeholder="Author" required />
+          <input type="number" id="year" placeholder="Year" required />
+          <select id="genre">
+            <option value="Fiction">Fiction</option>
+            <option value="Self-Help">Self-Help</option>
+            <option value="Non-Fiction">Non-Fiction</option>
+            <option value="Comedy">Comedy</option>
+            <option value="Memoir">Memoir</option>
+            <option value="Entertainment">Entertainment</option>
+          </select>
+          <input
+            type="text"
+            id="genreInput"
+            placeholder="Custom Genre (optional)"
+          />
+          <button type="submit">Add</button>
+          <button type="reset">Reset</button>
+        </form>
+        <img
+          src="https://cdn-icons-png.flaticon.com/128/29/29302.png"
+          alt="Book"
+          class="book-icon bottom-left"
+        />
+        <img
+          src="https://cdn-icons-png.flaticon.com/128/29/29302.png"
+          alt="Book"
+          class="book-icon bottom-right"
+        />
+      </div>
+      <!--Inventory Tracking-->
+      <h2>📗 Library Inventory</h2>
+      <div id="inventory" class="inventory-list"></div>
+
+      <div id="message"></div>
+
+      <div id="available-filter">
+        <input type="checkbox" id="availableOnly" />
+        <label for="availableOnly">Show only available books</label>
+      </div>
+
+      <h2>Books</h2>
+      <div id="output"></div>
+
+      <footer>
+        <p>Library by Wendy Kramer</p>
+      </footer>
+      <script src="LibraryClasses.js"></script>
+      <script src="main.js"></script>
+    </div>
+  </body>
+</html>
