@@ -34,7 +34,7 @@ Since this is a static HTML/JavaScript application, you have several options:
 3. Your default browser will open with the app running at `http://localhost:5500`
 
 **Method 2: Using a Simple HTTP Server**
-1. Open the integrated terminal (`Ctrl+` ` or View → Terminal)
+1. Open the integrated terminal (Ctrl+` or View → Terminal)
 2. Run one of these commands:
    - Python 3: `python -m http.server 8000`
    - Python 2: `python -m SimpleHTTPServer 8000`
